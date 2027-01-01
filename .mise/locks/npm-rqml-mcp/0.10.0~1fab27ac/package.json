@@ -2,6 +2,6 @@
   "name": "mise-npm-install",
   "private": true,
   "dependencies": {
-    "@rqml/mcp": "0.8.0"
+    "@rqml/mcp": "0.10.0"
   }
 }
