@@ -59,13 +59,16 @@ specifiers = ["0.11.0"]
 trust_policy_excludes = '["fast-xml-parser@4.5.7"]'
 
 [[tools."npm:@rqml/mcp"]]
-version = "0.8.0"
-aube = { path = ".mise/locks/npm-rqml-mcp/0.8.0~1fab27ac", digest = "sha256:3993913dd60435b7163ebaf01153518f9837688557b7801366a1a5ad6d504902" }
+version = "0.10.0"
+aube = { path = ".mise/locks/npm-rqml-mcp/0.10.0~1fab27ac", digest = "sha256:eeebb833a9be4f1e4377574bbb078c2e8ade1a6d8484b437e6b466828acf2638" }
 backend = "npm:@rqml/mcp"
-specifiers = ["0.8.0"]
+specifiers = ["0.10.0"]
 
 [tools."npm:@rqml/mcp".options]
 trust_policy_excludes = '["fast-xml-parser@4.5.7"]'
+
+[tools."npm:@rqml/mcp".provenance]
+repository = "github.com/rqml-org/rqml"
 
 [[tools."pipx:pre-commit"]]
 version = "4.7.0"
