@@ -2,6 +2,6 @@
   "name": "mise-npm-install",
   "private": true,
   "dependencies": {
-    "@rqml/cli": "0.11.0"
+    "@rqml/cli": "0.14.0"
   }
 }
