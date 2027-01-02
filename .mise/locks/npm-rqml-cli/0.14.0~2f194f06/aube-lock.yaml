@@ -9,20 +9,20 @@ importers:
   .:
     dependencies:
       '@rqml/cli':
-        specifier: 0.11.0
-        version: 0.11.0
+        specifier: 0.14.0
+        version: 0.14.0
 
 packages:
 
-  '@rqml/cli@0.11.0':
-    resolution: {integrity: sha512-Gu5XMDNt+/na2/8sDXySeFhO/V+eg8XhFujAR0hehJFBXBG/nUh3ORJYtSubMwxx5zy1uCFcrhjB26EglJVOLA==}
+  '@rqml/cli@0.14.0':
+    resolution: {integrity: sha512-WovZakXU9SfiuXKcCoLFFoRGG3u6xc+TYXRlD0RujBgkmdh7HWQGFEEirhVD26xo9a/MRPSdFyyLabS4zGg3CA==}
     hasBin: true
 
-  '@rqml/core@0.9.0':
-    resolution: {integrity: sha512-bcc9h61zaaM3BTvA093vjHWtvbTcAnTcp0l9wlZZ0VLal3OjkcP2f5xud6hlohInfnMSa3PwvZ8ybyup4QTYQQ==}
+  '@rqml/core@0.14.0':
+    resolution: {integrity: sha512-rCfgksHx+HToowNZJRHKgnTnsUx9b1zy2PWI4GaQyPZcZHiwRN2yFXajhLiDlgt/Ail02vIG3bjL1NOrAkcoog==}
 
-  '@rqml/schema@0.2.2':
-    resolution: {integrity: sha512-Gv0qqEGAS6HMErgFnOoeq43C1vs+s+lCGhv1qLoFSYSBLuLowkdCyiiNCZhQhacJlUJM67MmAc1tn+B77YEMDQ==}
+  '@rqml/schema@0.2.3':
+    resolution: {integrity: sha512-jRPddrJhCIVGfWDRX8W7Qdhf2RHVcwvD9ftVFOCMJXFOOJ5wKFpdevwtCK6VBEiyMOHpxo4Rz9F5WYp3N1uuLQ==}
 
   fast-xml-parser@4.5.7:
     resolution: {integrity: sha512-a6Qh1RMCNbSrU1+sAyAAZH3rTe+OaWJbNZIq0S+ifZciUUOQtlVxBJwoTUE2bYhysmG/RYyI5WJFIKdBahJdrQ==}
@@ -37,18 +37,18 @@ packages:
 
 snapshots:
 
-  '@rqml/cli@0.11.0':
+  '@rqml/cli@0.14.0':
     dependencies:
-      '@rqml/core': 0.9.0
-      '@rqml/schema': 0.2.2
+      '@rqml/core': 0.14.0
+      '@rqml/schema': 0.2.3
 
-  '@rqml/core@0.9.0':
+  '@rqml/core@0.14.0':
     dependencies:
-      '@rqml/schema': 0.2.2
+      '@rqml/schema': 0.2.3
       fast-xml-parser: 4.5.7
       libxml2-wasm: 0.7.2
 
-  '@rqml/schema@0.2.2': {}
+  '@rqml/schema@0.2.3': {}
 
   fast-xml-parser@4.5.7:
     dependencies:

@@ -50,13 +50,16 @@ checksum = "sha256:d2547f11d5f9b9d227c73ae32ce7c47ea9acfdf1fe77421268909c5e0c37d
 url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-win-x64.zip"
 
 [[tools."npm:@rqml/cli"]]
-version = "0.11.0"
-aube = { path = ".mise/locks/npm-rqml-cli/0.11.0~2f194f06", digest = "sha256:372145c3a22774fe493ec5b050f0edeab83bdea514a844b3e258577b894390d4" }
+version = "0.14.0"
+aube = { path = ".mise/locks/npm-rqml-cli/0.14.0~2f194f06", digest = "sha256:401f45c57d300d0d34dad18ad30813519cd937ea35370a53fac89dc6666a1003" }
 backend = "npm:@rqml/cli"
-specifiers = ["0.11.0"]
+specifiers = ["0.14.0"]
 
 [tools."npm:@rqml/cli".options]
 trust_policy_excludes = '["fast-xml-parser@4.5.7"]'
+
+[tools."npm:@rqml/cli".provenance]
+repository = "github.com/rqml-org/rqml"
 
 [[tools."npm:@rqml/mcp"]]
 version = "0.8.0"
